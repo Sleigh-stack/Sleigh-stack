@@ -128,15 +128,22 @@ verification, and a dark boot menu built from a single manifest.
 
 ---
 
-## GitHub activity
+## Engineering snapshot
 
-<div align="center">
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Sleigh-stack&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=2dd4bf&icon_color=2dd4bf&text_color=9aa7b4&include_all_commits=true&count_private=false" alt="GitHub statistics">
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sleigh-stack&layout=compact&hide_border=true&bg_color=00000000&title_color=2dd4bf&text_color=9aa7b4&langs_count=8" alt="Most used languages">
-</div>
+Numbers below are measured from the repositories, not estimated — every one is reproducible by cloning and
+running the same command.
 
-<sub>Counts public repositories only. Nothing here is padded — projects are built, tested and documented; the
-numbers follow.</sub>
+| | |
+|---|---|
+| **Test suites** | 197 unit tests in Vigil OS (`./gradlew test`), 81 in ULTRON (`pytest`) |
+| **Continuous integration** | 4 GitHub Actions pipelines: typecheck + build, lint + build, Python tests, package install |
+| **Languages in production use** | TypeScript, Python, Kotlin, Luau, PowerShell |
+| **Architecture** | 8 Gradle modules in Vigil OS · 5 subpackages in ULTRON · hand-rolled SVG charts and a Web Audio engine in the web projects |
+| **Licensing** | MIT across all project repositories |
+
+<sub>Live contribution graphs rely on third-party image services that are frequently unavailable, so this page
+shows measured facts instead — see the <a href="https://github.com/Sleigh-stack?tab=repositories">repositories</a>
+for the current state.</sub>
 
 ---
 
