@@ -7,7 +7,8 @@
 **Software engineer.** I work on realtime systems, on-device AI, and security tooling — the kind of
 software where the output has to be explainable, not just plausible.
 
-<a href="https://github.com/Sleigh-stack?tab=repositories"><img src="https://img.shields.io/badge/Projects-7-161b22?style=flat-square&logo=github&logoColor=white" alt="Projects"></a>
+<a href="#all-repositories"><img src="https://img.shields.io/badge/Projects-12-161b22?style=flat-square&logo=github&logoColor=white" alt="Projects"></a>
+<img src="https://img.shields.io/badge/Tests-477%20passing-2dd4bf?style=flat-square&labelColor=0d1117&color=2dd4bf" alt="Tests">
 <img src="https://img.shields.io/badge/Focus-AI%20%2F%20Security%20%2F%20Systems-0d1117?style=flat-square&labelColor=0d1117&color=2dd4bf" alt="Focus">
 <img src="https://img.shields.io/badge/License-MIT-0d1117?style=flat-square&labelColor=0d1117&color=22c55e" alt="License">
 
@@ -128,6 +129,57 @@ verification, and a dark boot menu built from a single manifest.
 
 ---
 
+## Tooling
+
+Five single-purpose command-line tools. Each one exists because the spreadsheet or the shell one-liner it replaced
+was wrong in a way nobody noticed.
+
+| Tool | What it does | Evidence |
+|---|---|---|
+| **[git-archaeology](https://github.com/Sleigh-stack/git-archaeology)** | Reads a commit log and reports what it means: change hotspots, bus factor, cadence, directory ownership | 27 tests · stdlib only |
+| **[log-triage](https://github.com/Sleigh-stack/log-triage)** | Finds brute force, password spray, enumeration and off-hours access in SSH logs — no SIEM | 28 tests · stdlib only |
+| **[threat-model](https://github.com/Sleigh-stack/threat-model)** | Validates a STRIDE model written as YAML, then renders the review document, a mermaid DFD and a risk register that can fail a build | 41 tests · 1 dependency |
+| **[subnet-forge](https://github.com/Sleigh-stack/subnet-forge)** | Inspects, splits and VLSM-allocates IPv4 space, with `/31`, `/32` and alignment handled correctly | 56 tests · stdlib only |
+| **[regex-lens](https://github.com/Sleigh-stack/regex-lens)** | Parses a regex, explains it in sentences, matches it, and draws its structure — checked against JavaScript's engine as an oracle | 47 tests · no build step |
+
+---
+
+## All repositories
+
+GitHub only pins six, so the complete list lives here. Every repository below is public, MIT licensed, and has a
+README that states what the project does *not* do.
+
+**Systems & interfaces**
+
+| Repository | What it is | Stack |
+|---|---|---|
+| [Vigil OS](https://github.com/Sleigh-stack/Vigil-OS) | Android security layer where a model may contribute signals but never decides a verdict | Kotlin · Compose · ONNX |
+| [ZenRadio AI](https://github.com/Sleigh-stack/ZenRadio-AI) | Radio app that composes its own music in the browser from a recipe and a seed | TypeScript · React 19 · Web Audio |
+| [NEXUS](https://github.com/Sleigh-stack/Nexus) | AI command centre: shader-driven core, real repository scanning, server-side model relay | React 19 · Three.js · Vite |
+| [ULTRON](https://github.com/Sleigh-stack/Ultron) | Fully local voice loop: VAD capture, Whisper, a local model, and a DSP chain for the reply | Python · faster-whisper · Ollama |
+| [ZombieOutbreak](https://github.com/Sleigh-stack/ZombieOutbreak) | Multiplayer Roblox wave-defence written as a real Rojo project with server-authoritative logic | Luau · Rojo |
+| [OS Image Library](https://github.com/Sleigh-stack/OS-Image-Library) | Portable Ventoy multiboot library: resumable downloads, real checksum verification, generated boot menu | PowerShell 5.1 · SHA-256 |
+
+**Security engineering**
+
+| Repository | What it is | Stack |
+|---|---|---|
+| [SENTINEL](https://github.com/Sleigh-stack/SENTINEL) | Security operations interface organised around four questions; remediating a finding recomputes the estate | React · TypeScript · hand-rolled SVG |
+| [log-triage](https://github.com/Sleigh-stack/log-triage) | Five rules over SSH authentication logs, with thresholds you can see and findings that carry their evidence | Python |
+| [threat-model](https://github.com/Sleigh-stack/threat-model) | A threat model as data: schema, cross-references, fixed risk matrix, `--check` gate for CI | Python · PyYAML |
+
+**Engineering tooling**
+
+| Repository | What it is | Stack |
+|---|---|---|
+| [git-archaeology](https://github.com/Sleigh-stack/git-archaeology) | Repository history analytics: hotspots, bus factor, single-author files, cadence, ownership | Python |
+| [subnet-forge](https://github.com/Sleigh-stack/subnet-forge) | IPv4 planning: split, VLSM allocate with best fit, overlap detection, waste per allocation | Python |
+| [regex-lens](https://github.com/Sleigh-stack/regex-lens) | Regex parser, explainer, backtracking matcher and SVG diagrammer, differentially tested against `RegExp` | TypeScript · Node 22+ |
+
+<sub>Also public: two forks (<code>MusicBot</code>, <code>warp</code>) kept for reference — upstream code, not mine.</sub>
+
+---
+
 ## Engineering snapshot
 
 Numbers below are measured from the repositories, not estimated — every one is reproducible by cloning and
@@ -135,10 +187,10 @@ running the same command.
 
 | | |
 |---|---|
-| **Test suites** | 197 unit tests in Vigil OS (`./gradlew test`), 81 in ULTRON (`pytest`) |
-| **Continuous integration** | 4 GitHub Actions pipelines: typecheck + build, lint + build, Python tests, package install |
+| **Test suites** | 477 tests: 197 in Vigil OS (`./gradlew test`), 81 in ULTRON, 152 across the four Python CLIs, 47 in regex-lens |
+| **Continuous integration** | 9 GitHub Actions pipelines, each running on Ubuntu and Windows |
 | **Languages in production use** | TypeScript, Python, Kotlin, Luau, PowerShell |
-| **Architecture** | 8 Gradle modules in Vigil OS · 5 subpackages in ULTRON · hand-rolled SVG charts and a Web Audio engine in the web projects |
+| **Architecture** | 8 Gradle modules in Vigil OS · 5 subpackages in ULTRON · hand-rolled SVG charts and a Web Audio engine in the web projects · 5 zero-dependency CLIs |
 | **Licensing** | MIT across all project repositories |
 
 <sub>Live contribution graphs rely on third-party image services that are frequently unavailable, so this page
