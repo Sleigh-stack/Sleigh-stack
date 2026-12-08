@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Vedant — systems, interfaces and security engineering">
+  <defs>
+    <linearGradient id="pf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08090b"/>
+      <stop offset="0.5" stop-color="#0c1013"/>
+      <stop offset="1" stop-color="#09100e"/>
+    </linearGradient>
+    <linearGradient id="pf-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e2e8ef"/>
+      <stop offset="0.55" stop-color="#94a3b8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <radialGradient id="pf-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#pf-bg)"/>
+
+  <g opacity="0.13" stroke="#334155" stroke-width="1">
+    <path d="M0 320L300 0M100 320L400 0M200 320L500 0M300 320L600 0M400 320L700 0M500 320L800 0M600 320L900 0M700 320L1000 0M800 320L1100 0M900 320L1200 0"/>
+    <path d="M0 80h1200M0 160h1200M0 240h1200"/>
+  </g>
+
+  <circle cx="1040" cy="140" r="220" fill="url(#pf-glow)"/>
+
+  <g transform="translate(1004 150)" fill="none" stroke="#2dd4bf">
+    <path d="M0-84 L72-46 V22 C72 66 40 92 0 106 C-40 92 -72 66 -72 22 V-46 Z" stroke-width="1.5" stroke-opacity="0.5"/>
+    <circle r="52" stroke-width="1" stroke-opacity="0.35"/>
+    <circle r="34" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="2 6"/>
+    <path d="M-52 0h104M0-52v104" stroke-width="0.75" stroke-opacity="0.2"/>
+  </g>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="92" fill="#2dd4bf" font-size="12" letter-spacing="8" font-weight="600">SOFTWARE · AI · SECURITY · SYSTEMS</text>
+    <text x="58" y="176" fill="#f1f5f9" font-size="72" font-weight="700" letter-spacing="-1.5">Vedant</text>
+    <text x="64" y="216" fill="#94a3b8" font-size="18" font-weight="300">I build systems that generate, verify and explain — not dashboards that decorate.</text>
+    <rect x="62" y="238" width="420" height="2" fill="url(#pf-accent)"/>
+    <text x="62" y="272" fill="#5b6b7d" font-size="12" letter-spacing="3">REALTIME AUDIO · LOCAL AI · SECURITY TOOLING · PLATFORM ENGINEERING</text>
+  </g>
+</svg>
