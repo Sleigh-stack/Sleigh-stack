@@ -5,8 +5,8 @@
 ---
 
 <table border="0" align="center" width="84%">
-  <tr>
-    <td valign="top" width="60%">
+<tr>
+<td valign="top" width="60%">
 
 ### what
 
@@ -25,23 +25,23 @@ that replace the shell one-liner with something a second person can read — `lo
 Deterministic code makes the decision; a model may only add a signal. Keys stay server-side. Every
 README says what the project does **not** do. Test suites run without a GPU, a microphone or a network.
 
-    </td>
-    <td valign="top" width="40%" align="right">
-      <p><strong>SELECTED</strong><br>
-      <code>01</code> &nbsp; <a href="https://github.com/Sleigh-stack/Vigil-OS">Vigil OS</a><br>
-      <code>02</code> &nbsp; <a href="https://github.com/Sleigh-stack/ZenRadio-AI">ZenRadio AI</a><br>
-      <code>03</code> &nbsp; <a href="https://github.com/Sleigh-stack/SENTINEL">SENTINEL</a><br>
-      <code>04</code> &nbsp; <a href="https://github.com/Sleigh-stack/Nexus">NEXUS</a><br>
-      <code>05</code> &nbsp; <a href="https://github.com/Sleigh-stack/Ultron">ULTRON</a><br>
-      <code>06</code> &nbsp; <a href="https://github.com/Sleigh-stack/regex-lens">regex-lens</a></p>
+</td>
+<td valign="top" width="40%" align="right">
+<p><strong>SELECTED</strong><br>
+<code>01</code> &nbsp; <a href="https://github.com/Sleigh-stack/Vigil-OS">Vigil OS</a><br>
+<code>02</code> &nbsp; <a href="https://github.com/Sleigh-stack/ZenRadio-AI">ZenRadio AI</a><br>
+<code>03</code> &nbsp; <a href="https://github.com/Sleigh-stack/SENTINEL">SENTINEL</a><br>
+<code>04</code> &nbsp; <a href="https://github.com/Sleigh-stack/Nexus">NEXUS</a><br>
+<code>05</code> &nbsp; <a href="https://github.com/Sleigh-stack/Ultron">ULTRON</a><br>
+<code>06</code> &nbsp; <a href="https://github.com/Sleigh-stack/regex-lens">regex-lens</a></p>
 
-      <p><strong>FIND</strong><br>
-      <a href="https://vedant-kumar.netlify.app/">vedant-kumar.netlify.app</a><br>
-      <a href="mailto:email2vedantk@gmail.com">email2vedantk@gmail.com</a><br>
-      <a href="https://www.linkedin.com/in/vedant-kumar-development/">linkedin</a><br>
-      <a href="https://github.com/Sleigh-stack?tab=repositories">all 15 repositories</a></p>
-    </td>
-  </tr>
+<p><strong>FIND</strong><br>
+<a href="https://vedant-kumar.netlify.app/">vedant-kumar.netlify.app</a><br>
+<a href="mailto:email2vedantk@gmail.com">email2vedantk@gmail.com</a><br>
+<a href="https://www.linkedin.com/in/vedant-kumar-development/">linkedin</a><br>
+<a href="https://github.com/Sleigh-stack?tab=repositories">all 15 repositories</a></p>
+</td>
+</tr>
 </table>
 
 ---
