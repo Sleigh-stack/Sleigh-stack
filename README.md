@@ -69,14 +69,19 @@ language composes a set rather than returning a list.
 
 Four command-line programs, each built because the shell one-liner it replaced was silently wrong.
 
-| Tool | Job | Build |
-|---|---|---|
-| **[subnet-forge](https://github.com/Sleigh-stack/subnet-forge)** | Inspect, split and VLSM-allocate IPv4 space. Best fit, overlap detection, waste per allocation | Python · stdlib |
-| **[log-triage](https://github.com/Sleigh-stack/log-triage)** | Credential attacks in SSH logs: brute force, spray, enumeration, off-hours access | Python · stdlib |
-| **[threat-model](https://github.com/Sleigh-stack/threat-model)** | A STRIDE model as YAML → review document, mermaid diagram, risk register, CI gate | Python · PyYAML |
-| **[regex-lens](https://github.com/Sleigh-stack/regex-lens)** | Parse a regex, explain it in sentences, match with it, draw its structure | TypeScript · Node 22+ |
+**[subnet-forge](https://github.com/Sleigh-stack/subnet-forge)** — Inspect, split and VLSM-allocate IPv4
+space: best fit, overlap detection, waste reported per allocation. `Python · stdlib`
 
-Real output, not a mock-up:
+**[log-triage](https://github.com/Sleigh-stack/log-triage)** — Credential attacks in SSH logs: brute
+force, password spray, enumeration, off-hours access. `Python · stdlib`
+
+**[threat-model](https://github.com/Sleigh-stack/threat-model)** — A STRIDE model as YAML, rendered to a
+review document, a mermaid diagram and a risk register that can fail a CI build. `Python · PyYAML`
+
+**[regex-lens](https://github.com/Sleigh-stack/regex-lens)** — Parse a regular expression, explain it in
+sentences, match with it, draw its structure. `TypeScript · Node 22+`
+
+Captured from the installed build:
 
 ```
 $ subnet-forge allocate 10.20.0.0/24 --request web:60 --request api:28 --request db:12 --request vpn:6
