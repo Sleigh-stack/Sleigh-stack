@@ -1,49 +1,47 @@
 <p align="center">
-  <img src="assets/wordmark.svg" alt="Vedant — software engineering, local AI and security tooling" width="100%" />
+  <img src="./assets/liquid-morph-wordmark.svg" alt="Vedant — software engineering, AI systems and security tooling" width="100%" />
 </p>
 
-<table border="0" width="100%">
-<tr>
-<td width="62%" valign="top">
+---
+
+<table border="0" align="center" width="84%">
+  <tr>
+    <td valign="top" width="60%">
 
 ### what
 
-I build systems that generate, verify and explain. Realtime audio in the browser, local
-inference on a phone, and command-line tools that produce a number you can trace back to its
-source. Deterministic code makes the decision; a model may only contribute signals.
+I build AI systems, software and interfaces that explain themselves: a security layer on Android
+where a deterministic engine decides, a browser that composes its own music, and command-line tools
+that report a number you can trace back to its source.
 
 ### now
 
-Extending on-device threat classification and the scoring model in Vigil OS. Writing tooling that
-replaces the shell one-liner with something a second person can read — `log-triage`,
+Extending on-device threat classification and the scoring model in Vigil OS. Writing small tools
+that replace the shell one-liner with something a second person can read — `log-triage`,
 `threat-model`, `subnet-forge`, `regex-lens`.
 
 ### approach
 
-Every README says what the project does **not** do. Keys stay server-side. Test suites run without
-a GPU, a microphone or a network. Where a number appears on screen, its source is a real
-computation, not a decoration.
+Deterministic code makes the decision; a model may only add a signal. Keys stay server-side. Every
+README says what the project does **not** do. Test suites run without a GPU, a microphone or a network.
 
-</td>
-<td width="38%" valign="top" align="right">
+    </td>
+    <td valign="top" width="40%" align="right">
+      <p><strong>SELECTED</strong><br>
+      <code>01</code> &nbsp; <a href="https://github.com/Sleigh-stack/Vigil-OS">Vigil OS</a><br>
+      <code>02</code> &nbsp; <a href="https://github.com/Sleigh-stack/ZenRadio-AI">ZenRadio AI</a><br>
+      <code>03</code> &nbsp; <a href="https://github.com/Sleigh-stack/SENTINEL">SENTINEL</a><br>
+      <code>04</code> &nbsp; <a href="https://github.com/Sleigh-stack/Nexus">NEXUS</a><br>
+      <code>05</code> &nbsp; <a href="https://github.com/Sleigh-stack/Ultron">ULTRON</a><br>
+      <code>06</code> &nbsp; <a href="https://github.com/Sleigh-stack/regex-lens">regex-lens</a></p>
 
-**SELECTED**
-
-<code>01</code>&nbsp; <a href="https://github.com/Sleigh-stack/Vigil-OS">Vigil OS</a><br>
-<code>02</code>&nbsp; <a href="https://github.com/Sleigh-stack/ZenRadio-AI">ZenRadio AI</a><br>
-<code>03</code>&nbsp; <a href="https://github.com/Sleigh-stack/SENTINEL">SENTINEL</a><br>
-<code>04</code>&nbsp; <a href="https://github.com/Sleigh-stack/Nexus">NEXUS</a><br>
-<code>05</code>&nbsp; <a href="https://github.com/Sleigh-stack/Ultron">ULTRON</a><br>
-<code>06</code>&nbsp; <a href="https://github.com/Sleigh-stack/regex-lens">regex-lens</a>
-
-**FIND**
-
-<a href="https://vedant-kumar.netlify.app/">vedant-kumar.netlify.app</a><br>
-<a href="https://github.com/Sleigh-stack?tab=repositories">all 15 repositories</a><br>
-<a href="https://github.com/Sleigh-stack">github.com/Sleigh-stack</a>
-
-</td>
-</tr>
+      <p><strong>FIND</strong><br>
+      <a href="https://vedant-kumar.netlify.app/">vedant-kumar.netlify.app</a><br>
+      <a href="mailto:email2vedantk@gmail.com">email2vedantk@gmail.com</a><br>
+      <a href="https://www.linkedin.com/in/vedant-kumar-development/">linkedin</a><br>
+      <a href="https://github.com/Sleigh-stack?tab=repositories">all 15 repositories</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
