@@ -15,7 +15,7 @@ command-line tools that return a number you can trace back to its source.
 
 ---
 
-## Selected work
+## 01 — Selected work
 
 ### Vigil OS — security decisions you can audit
 
@@ -65,7 +65,7 @@ language composes a set rather than returning a list.
 
 ---
 
-## Tools
+## 02 — Tools
 
 Four command-line programs, each built because the shell one-liner it replaced was silently wrong.
 
@@ -98,7 +98,7 @@ vpn    10.20.0.112/29  6       6       0      10.20.0.113 -> 10.20.0.118
 
 ---
 
-## All repositories
+## 03 — All repositories
 
 Fifteen public repositories. Twelve are mine, MIT licensed and documented with their limits; two are
 forks kept for reference.
@@ -121,7 +121,7 @@ forks kept for reference.
 
 ---
 
-## Evidence
+## 04 — Evidence
 
 | | |
 |---|---|
@@ -133,7 +133,7 @@ forks kept for reference.
 
 ---
 
-## Method
+## 05 — Method
 
 - **Deterministic core, probabilistic edge.** Seeded data, seeded audio, fixed inputs. A model may rank and suggest; it does not decide.
 - **Limits written down.** Every README has a section on what the project does not do. It is the first thing a reviewer should read.
