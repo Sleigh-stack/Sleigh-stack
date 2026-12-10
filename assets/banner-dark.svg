@@ -19,8 +19,8 @@
   <rect x="56" y="262" width="640" height="1" fill="#f4f1ea" fill-opacity="0.28"/>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="10.5" letter-spacing="2.4" fill="#edeae3" fill-opacity="0.66">
-    <text x="56" y="290">477 TESTS</text>
-    <text x="168" y="290">12 PROJECTS</text>
+    <text x="56" y="290">561 TESTS</text>
+    <text x="168" y="290">13 PROJECTS</text>
     <text x="300" y="290">MIT LICENSED</text>
     <text x="440" y="290">GITHUB.COM/SLEIGH-STACK</text>
   </g>
