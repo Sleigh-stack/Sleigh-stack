@@ -20,7 +20,7 @@ return a number you can trace back to its source.
 
 ### CORTEX — a machine learning framework built from first principles
 
-C++20 · pybind11 · Python · React + TypeScript · D3 · 81 tests · Apache-2.0
+C++20 · pybind11 · Python · React + TypeScript · D3 · 101 tests · Apache-2.0
 
 <img src="https://raw.githubusercontent.com/Sleigh-stack/CORTEX/main/assets/screenshots/studio-training-live.png" alt="CORTEX Studio: live loss curve, evaluation accuracy, gradient magnitude and throughput from a real training run" width="100%">
 
@@ -146,7 +146,7 @@ forks kept for reference.
 
 | | |
 |---|---|
-| **Tests** | 561 passing, reproducible from a clean clone. The four Python and TypeScript tools need no network, GPU or device; CORTEX builds its engine locally |
+| **Tests** | 578 passing, reproducible from a clean clone. The four Python and TypeScript tools need no network, GPU or device; CORTEX builds its engine locally |
 | **CI** | 10 GitHub Actions pipelines, on Ubuntu and Windows |
 | **Licence** | MIT on the application projects, Apache-2.0 on CORTEX |
 | **Languages** | C++20 · TypeScript · Python · Kotlin · Luau · PowerShell |
